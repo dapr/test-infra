@@ -1,6 +1,6 @@
 module test-infra/scheduler-jobs
 
-go 1.23.5
+go 1.25.0
 
 require (
 	github.com/dapr/dapr v1.15.0-rc.10
@@ -14,7 +14,7 @@ require (
 	go.opentelemetry.io/otel v1.34.0 // indirect
 	golang.org/x/net v0.34.0 // indirect
 	golang.org/x/sys v0.29.0 // indirect
-	golang.org/x/text v0.21.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	google.golang.org/genproto/googleapis/rpc v0.0.0-20250124145028-65684f501c47 // indirect
 	google.golang.org/protobuf v1.36.4 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
